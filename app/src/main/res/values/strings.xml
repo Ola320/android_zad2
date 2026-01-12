@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">zad2</string>
+    <string name="title_activity_prompt">PromptActivity</string>
+</resources>
